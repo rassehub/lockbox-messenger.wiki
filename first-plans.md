@@ -1,6 +1,9 @@
 frontend: Flutter
+
 backend: Rust with Actix framework
+
 database: SQLite
+
 target OS: Android
 
 planned features:
