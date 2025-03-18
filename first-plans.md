@@ -1,4 +1,4 @@
-frontend: Flutter
+frontend: React Native
 
 backend: Rust with Actix framework
 
